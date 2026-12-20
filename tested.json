@@ -11,5 +11,6 @@
   { "version": "3.0.1", "device": "Akai MPC Live III (Gen2)", "firmware": "3.10", "date": "2026-11-24",
     "note": "MOD WHEEL widget and Q-Link, nameplate; installed from the release zip and looked at on the unit. Not yet run on a Force / Gen1 (Eco default)." },
   {"version": "3.0.2", "device": "Akai MPC Live III (Gen2)", "firmware": "3.10", "date": "2026-11-24",
-    "note": "Release zip installed on the unit from the draft release; loads, skin and sound checked. Not yet run on a Force / Gen1."}
+    "note": "Release zip installed on the unit from the draft release; loads, skin and sound checked. Not yet run on a Force / Gen1."},
+  {"version": "3.0.3", "device": "Akai MPC Live III (Gen2)", "firmware": "3.10", "date": "2026-12-20", "note": "Icon-only release (Sounds mode tile and Track Edit icon): same plugin files as 3.0.2, tested on this device on 2026-11-24."}
 ]
